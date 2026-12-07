@@ -9,6 +9,6 @@ jobs:
   python:
     user: Kuroi-Kage/devsecops-platform/.github/workflows/python-ci.yml@v0.1.0
     with:
-      working-directory: app/traitements-d-image
+      working-directory: "."
       source-dirs: "api service models controllers traitements parametres"
       coverage-threshold: 70
