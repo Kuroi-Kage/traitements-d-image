@@ -7,7 +7,7 @@ permissions:
 
 jobs:
   python:
-    uses: Kuroi-Kage/devsecops-platform/.github/workflows/python-ci.yml@v0.1.0
+    uses: Kuroi-Kage/devsecops-platform/.github/workflows/python-ci.yml@main
     with:
       working-directory: app/traitements-d-image
       source-dirs: "api service models controllers traitements parametres"
