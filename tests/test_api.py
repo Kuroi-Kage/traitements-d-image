@@ -2,11 +2,9 @@ import io
 
 import cv2
 import numpy as np
-
 from fastapi.testclient import TestClient
 
 from api.main import app
-
 
 client = TestClient(app)
 

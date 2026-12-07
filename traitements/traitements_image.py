@@ -1,6 +1,8 @@
 import cv2
 import numpy as np
+
 from traitements.traitements import Traitement
+
 
 class EgalisationHistogramme(Traitement):
     nom = "Égaliser l'histogramme"

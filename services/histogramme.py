@@ -1,5 +1,6 @@
 import cv2
 
+
 class Histogramme:
     """Calcule des données d'histogramme
     """

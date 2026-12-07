@@ -1,9 +1,9 @@
 import cv2
 
 from models.model_stockage import ImageModel
+from parametres.parametres_traitements import ParametresTraitement
 from services.exporter import ImageExporter
 from services.histogramme import Histogramme
-from parametres.parametres_traitements import ParametresTraitement
 
 
 class ImageController:
@@ -17,7 +17,7 @@ class ImageController:
         """Charge une image depuis les disque"""
         image = cv2.imread(chemin)
         if image is None:
-            raise IOError(f"Impossible de lire l'image : {chemin}")
+            raise OSError(f"Impossible de lire l'image : {chemin}")
         self.modele.charger_image(image)
         return image
     

@@ -1,14 +1,14 @@
 import cv2
 import numpy as np
 
+from parametres.parametres_traitements import ParametresTraitement
 from traitements.traitements_image import (
-    EgalisationHistogramme,
-    Filtrage,
-    DetectionContours,
     Binarisation,
     ConversionNiveauGris,
+    DetectionContours,
+    EgalisationHistogramme,
+    Filtrage,
 )
-from parametres.parametres_traitements import ParametresTraitement
 
 
 def test_egalisation_histogramme():
