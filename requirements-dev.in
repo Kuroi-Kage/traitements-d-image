@@ -4,3 +4,4 @@ pytest-cov
 bandit
 ruff
 pip-audit
+httpx2
