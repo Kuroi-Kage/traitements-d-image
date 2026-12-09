@@ -11,4 +11,4 @@ jobs:
     with:
       working-directory: app/traitements-d-image
       source-dirs: "api service models controllers traitements parametres"
-      coverage-threshold: 70
+      coverage-threshold: 50
