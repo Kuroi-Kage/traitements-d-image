@@ -1,5 +1,6 @@
 import uuid
 
+
 class Calque:
     def __init__(self, image):
         self.id = str(uuid.uuid4())

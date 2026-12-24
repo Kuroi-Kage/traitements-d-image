@@ -1,5 +1,6 @@
 from abc import ABC, abstractmethod
 
+
 class Traitement(ABC):
     """Classe de base abstraite pour tous les  traitements d'image."""
     
@@ -13,4 +14,4 @@ class Traitement(ABC):
         :param params: instance de ParametresTraitement
         :return: nouvelle image traitée
         """
-        raise NotImplemented
+        raise NotImplementedError

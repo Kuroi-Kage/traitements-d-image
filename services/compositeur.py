@@ -1,6 +1,7 @@
 import cv2
 import numpy as np
 
+
 def _appliquer_mode_fusion(base, calque_image, mode):
     base_f = base.astype(np.float32)
     calque_f = calque_image.astype(np.float32)

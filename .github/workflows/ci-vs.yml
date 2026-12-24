@@ -1,0 +1,15 @@
+name: ci-v2
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    uses: Kuroi-Kage/devsecops-platform/.github/workflows/python-ci.yml@v0.1.1
+    with:
+      working-directory: "."
+      source-dirs: "api services models controllers traitements parametres"
+      python-version: "3.13"
+      coverage-threshold: 50

@@ -1,7 +1,9 @@
 """GÈRE LES SESSIONS D'EDITION D'IMAGE CÔTÉ SERVEUR"""
 
 import uuid
+
 from controllers.controller import ImageController
+
 
 class Session:
     def __init__(self):

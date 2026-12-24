@@ -6,3 +6,9 @@ img_teste/
 .env
 .refact/
 
+.venv/
+.coverage
+coverage.xml
+__pycache__/
+.pytest_cache/
+.ruff_cache/

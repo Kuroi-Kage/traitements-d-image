@@ -1,4 +1,7 @@
+import sys
+
 import cv2
+
 from .traitements_image import EgalisationHistogramme
 
 image = cv2.imread("img_teste/zenitsu-agatsuma-5120x2880-22696.png")
@@ -7,7 +10,7 @@ image = cv2.imread("img_teste/zenitsu-agatsuma-5120x2880-22696.png")
 
 if image is None:
     print("Erreur: impossible de charge l'image")
-    exit()
+    sys.exit()
     
 print("Image chargée:", image.shape)
 
@@ -20,7 +23,7 @@ print("Méthode appliquer() executée")
 
 if resultat is None:
     print("Le traitement retourne une image")
-    exit()
+    sys.exit()
     
 hauteur_max = 700
 largeur_max = 1000

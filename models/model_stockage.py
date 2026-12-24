@@ -2,6 +2,7 @@
 
 import copy
 
+
 class ImageModel:
     """
     Garde l'image originale, l'image courante et un histoorique

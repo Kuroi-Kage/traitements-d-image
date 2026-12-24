@@ -1,17 +1,29 @@
 import base64
+import logging
+
 import cv2
 import numpy as np
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
-from services.interpreteur import Interpreteur
 
 from api.session import session
+from services.interpreteur import Interpreteur
 from traitements.traitements_image import (
-    Binarisation, ConversionNiveauGris, DetectionContours, 
-    EgalisationHistogramme, Filtrage,Rotation, Recadrage, Redimensionnement, Effacement, Amelioration
+    Amelioration,
+    Binarisation,
+    ConversionNiveauGris,
+    DetectionContours,
+    Effacement,
+    EgalisationHistogramme,
+    Filtrage,
+    Recadrage,
+    Redimensionnement,
+    Rotation,
 )
+
+logger = logging.getLogger(__name__)
 
 app = FastAPI(title="API de traitement d'image")
 
@@ -104,8 +116,9 @@ def appliquer_instructions(session_id: str, requete: InstructionsRequete):
     try:
         interpreteur = Interpreteur()
         etapes = interpreteur.interpreter(requete.instructions)
-    except Exception as erreur:
-        raise HTTPException(status_code=502, detail=f"Erreur du service IA : {erreur}")
+    except Exception: #LLM GEMINI_API_KEY
+        logger.exception("Échec du service IA")
+        raise HTTPException(status_code=502, detail="Service IA indisponible") from None
     
     if not etapes:
         raise HTTPException(
