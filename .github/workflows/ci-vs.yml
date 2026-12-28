@@ -14,12 +14,12 @@ jobs:
       python-version: "3.13"
       coverage-threshold: 50
 
-security:
-  uses: Kuroi-Kage/devsecops-platform/.github/workflows/security-baseline.yml@v0.2.1
-  permissions:
-    contents: read
-    security-events: write
-  with:
-    semgrep-configs: "--config p/python --config p/owasp-top-ten"
-    semgrep-paths: "api services models controllers traitements parametres"
-    upload-sarif: false
+  security:
+    uses: Kuroi-Kage/devsecops-platform/.github/workflows/security-baseline.yml@v0.2.1
+    permissions:
+      contents: read
+      security-events: write
+    with:
+      semgrep-configs: "--config p/python --config p/owasp-top-ten"
+      semgrep-paths: "api services models controllers traitements parametres"
+      upload-sarif: false
