@@ -15,7 +15,7 @@ jobs:
       coverage-threshold: 50
 
   security:
-    uses: Kuroi-Kage/devsecops-platform/.github/workflows/security-baseline.yml@v0.2.2
+    uses: Kuroi-Kage/devsecops-platform/.github/workflows/security-baseline.yml@v0.2.3
     permissions:
       contents: read
       security-events: write
